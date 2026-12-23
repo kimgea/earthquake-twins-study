@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="435" viewBox="0 0 1020 435" font-family="Liberation Sans,Arial,sans-serif">
+<title>Manual P arrivals relative to CCM</title>
+<rect width="1020" height="435" fill="#f7f9fa"/>
+<text x="24" y="36" text-anchor="start" font-size="26" font-weight="700" fill="#122d42">Manual P arrivals relative to CCM</text>
+<circle cx="610.00" cy="28.00" r="7" fill="#ac420b" stroke="white" stroke-width="2"/>
+<text x="625" y="35" text-anchor="start" font-size="20" font-weight="400" fill="#122d42">2020</text>
+<circle cx="716.00" cy="28.00" r="7" fill="#00685c" stroke="white" stroke-width="2"/>
+<text x="731" y="35" text-anchor="start" font-size="20" font-weight="400" fill="#122d42">2019</text>
+<text x="990" y="35" text-anchor="end" font-size="18" font-weight="400" fill="#275680">Difference</text>
+<path d="M195 90 V380" stroke="#cfdae0"/>
+<text x="195" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#275680">-180 s</text>
+<path d="M375 90 V380" stroke="#cfdae0"/>
+<text x="375" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#275680">-120 s</text>
+<path d="M555 90 V380" stroke="#cfdae0"/>
+<text x="555" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#275680">-60 s</text>
+<path d="M735 90 V380" stroke="#122d42"/>
+<text x="735" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#275680">0 s</text>
+<path d="M825 90 V380" stroke="#cfdae0"/>
+<text x="825" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#275680">30 s</text>
+<text x="24" y="123" text-anchor="start" font-size="21" font-weight="700" fill="#122d42">CCM</text>
+<path d="M735.00 110 L735.00 124" stroke="#829da8" stroke-width="2"/>
+<circle cx="735.00" cy="110.00" r="7" fill="#ac420b" stroke="white" stroke-width="2"/>
+<circle cx="735.00" cy="124.00" r="7" fill="#00685c" stroke="white" stroke-width="2"/>
+<text x="990" y="123" text-anchor="end" font-size="20" font-weight="400" fill="#122d42">reference</text>
+<text x="24" y="181" text-anchor="start" font-size="21" font-weight="700" fill="#122d42">TUC</text>
+<path d="M573.66 168 L567.60 182" stroke="#829da8" stroke-width="2"/>
+<circle cx="573.66" cy="168.00" r="7" fill="#ac420b" stroke="white" stroke-width="2"/>
+<circle cx="567.60" cy="182.00" r="7" fill="#00685c" stroke="white" stroke-width="2"/>
+<text x="990" y="181" text-anchor="end" font-size="20" font-weight="400" fill="#122d42">2.02 s</text>
+<text x="24" y="239" text-anchor="start" font-size="21" font-weight="700" fill="#122d42">WCI</text>
+<path d="M797.49 226 L795.18 240" stroke="#829da8" stroke-width="2"/>
+<circle cx="797.49" cy="226.00" r="7" fill="#ac420b" stroke="white" stroke-width="2"/>
+<circle cx="795.18" cy="240.00" r="7" fill="#00685c" stroke="white" stroke-width="2"/>
+<text x="990" y="239" text-anchor="end" font-size="20" font-weight="400" fill="#122d42">0.77 s</text>
+<text x="24" y="297" text-anchor="start" font-size="21" font-weight="700" fill="#122d42">WVT</text>
+<path d="M810.87 284 L807.51 298" stroke="#829da8" stroke-width="2"/>
+<circle cx="810.87" cy="284.00" r="7" fill="#ac420b" stroke="white" stroke-width="2"/>
+<circle cx="807.51" cy="298.00" r="7" fill="#00685c" stroke="white" stroke-width="2"/>
+<text x="990" y="297" text-anchor="end" font-size="20" font-weight="700" fill="#122d42">1.12 s</text>
+<text x="24" y="355" text-anchor="start" font-size="21" font-weight="700" fill="#122d42">MAJO</text>
+<path d="M635.25 342 L218.28 356" stroke="#829da8" stroke-width="2"/>
+<circle cx="635.25" cy="342.00" r="7" fill="#ac420b" stroke="white" stroke-width="2"/>
+<circle cx="218.28" cy="356.00" r="7" fill="#00685c" stroke="white" stroke-width="2"/>
+<text x="990" y="355" text-anchor="end" font-size="20" font-weight="700" fill="#122d42">138.99 s</text>
+<text x="24" y="411" text-anchor="start" font-size="18" font-weight="400" fill="#122d42">Negative times mean the wave reached that station before CCM. Each event has its own zero.</text>
+</svg>
